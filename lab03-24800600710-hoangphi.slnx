@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="bai01-hethongqlysv-mdi/bai01-hethongqlysv-mdi.csproj" />
   <Project Path="bai02-themsuaqlysinhvien/bai02-themsuaqlysinhvien.csproj" />
+  <Project Path="bai03-ungdungvetranhmini/bai03-ungdungvetranhmini.csproj" Id="95b3549f-afd1-4044-8f89-bc3a545bdf28" />
 </Solution>
